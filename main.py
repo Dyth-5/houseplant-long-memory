@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "The houseplant keeps a ledger of every dry week you gave it, "
-    "and the yellow leaf it shows you this morning was decided months ago."
+    "Your houseplant remembers every week you forgot to water it; "
+    "the yellow leaf is just the oldest page of that diary, finally turned."
 )
 
 
