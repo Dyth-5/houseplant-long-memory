@@ -1,16 +1,15 @@
 import os
 
-TEXT = (
-    "The houseplant remembers every vacation you took without watering "
-    "it, and it has been patiently rehearsing this exact shade of yellow "
-    "for the day you return."
+ENTRY = (
+    "The houseplant keeps a ledger of every dry week you gave it, "
+    "and the yellow leaf it shows you this morning was decided months ago."
 )
 
 
 def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(TEXT)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(ENTRY)
 
 
 if __name__ == "__main__":
